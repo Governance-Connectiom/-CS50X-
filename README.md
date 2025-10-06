@@ -1,2 +1,3 @@
-# -CS50X-
-&lt;tmp == NULL&lt;
+<#CS50X
+<tmp == NULL
+<
